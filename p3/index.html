@@ -1,0 +1,73 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Bank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Secure Bank Ltd.</h1>
+    <h2>Banking Calculator</h2>
+
+    <div class="container">
+
+        <h3>Loan Eligibility</h3>
+
+        <input type="number" id="income" placeholder="Monthly Income">
+
+        <button onclick="checkLoan()">Check Loan</button>
+
+        <p id="result"></p>
+
+        <hr>
+
+        <h3>Simple Interest Calculator</h3>
+
+        <input type="number" id="amount" placeholder="Principal Amount">
+        <input type="number" id="rate" placeholder="Interest Rate">
+        <input type="number" id="time" placeholder="Time in Years">
+
+        <button onclick="calculateInterest()">Calculate Interest</button>
+
+        <p id="interestResult"></p>
+
+        <hr>
+
+<hr>
+
+<h3>EMI Estimation</h3>
+
+<input type="number" id="loanAmount" placeholder="Loan Amount">
+
+<input type="number" id="emiRate" placeholder="Annual Interest Rate (%)">
+
+<input type="number" id="emiTime" placeholder="Duration (Years)">
+
+<button onclick="calculateEMI()">Calculate EMI</button>
+
+<p id="emiResult"></p>
+
+
+        <h3>Account Summary</h3>
+
+        <input type="text" id="name" placeholder="Customer Name">
+
+        <select id="account">
+            <option value="Savings">Savings</option>
+            <option value="Current">Current</option>
+            <option value="Fixed">Fixed Deposit</option>
+        </select>
+
+        <button onclick="accountSummary()">Show Summary</button>
+
+        <p id="summary"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
